@@ -11,6 +11,10 @@ window.addEventListener("DOMContentLoaded", () => {
     fetch(RSS_URL)
         .then(res => res.json())
         .then(data => {
+            console.log("Data loaded:", data);
+            console.log(data.items.slice(0,6).map(i => i.thumbnail));
+
+
 
             const newsContainer = document.getElementById("news-container");
 
